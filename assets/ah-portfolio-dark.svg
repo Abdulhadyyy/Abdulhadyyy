@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Abdul Hadi — Data Integration and Automation</title><desc id="desc">Python, APIs and data workflows. From raw inputs to reliable outputs.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0A111F"/><stop offset="1" stop-color="#132B44"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#34526E" stroke-width="0.6" opacity=".23"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#bg)" stroke="#2C435B" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="338" rx="22" fill="url(#grid)" opacity=".55"/>
+<path d="M38 38H1162" stroke="#2C435B"/><path d="M38 302H1162" stroke="#2C435B"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="54" y="63" width="5" height="21" rx="2.5" fill="#75D9F5"/><text x="70" y="79" font-size="14" font-weight="700" letter-spacing="3.4" fill="#75D9F5">DEVELOPER PORTFOLIO / DATA SYSTEMS</text>
+<text x="52" y="148" font-size="61" font-weight="700" letter-spacing="-1.6" fill="#F4F8FF">Abdul Hadi.</text>
+<text x="55" y="188" font-size="29" font-weight="600" fill="#F4F8FF">Data Integration &amp; Automation</text>
+<text x="56" y="224" font-size="17" fill="#B3C7DD">Python · APIs · Reliable data workflows</text>
+<text x="56" y="269" font-size="12" font-weight="700" letter-spacing="1.8" fill="#7794AD">EXTRACT  /  VALIDATE  /  AUTOMATE</text>
+<g transform="translate(785 58)"><rect x="0" y="0" width="352" height="222" rx="15" fill="#111F31" stroke="#2C435B"/><text x="22" y="28" font-size="11" font-weight="700" letter-spacing="1.8" fill="#7794AD">DATA WORKFLOW</text><path d="M22 43H330" stroke="#2C435B"/>
+<g fill="none" stroke="#75D9F5" stroke-width="1.5"><rect x="22" y="59" width="72" height="51" rx="9"/><path d="M38 77h40m-40 8h29m-29 8h34"/><rect x="140" y="59" width="72" height="51" rx="9"/><path d="M154 75h45m-45 9h45m-45 9h45"/><circle cx="168" cy="75" r="3" fill="#111F31"/><circle cx="190" cy="84" r="3" fill="#111F31"/><circle cx="175" cy="93" r="3" fill="#111F31"/><rect x="258" y="59" width="72" height="51" rx="9"/><path d="M276 70h25l10 10v18h-35z M301 70v10h10 M282 87h21m-21 5h21"/><path d="M99 85h32m-5-5 5 5-5 5 M217 85h32m-5-5 5 5-5 5"/></g>
+<g fill="#B3C7DD" font-size="11" font-weight="700" text-anchor="middle"><text x="58" y="127">INGEST</text><text x="176" y="127">PROCESS</text><text x="294" y="127">EXPORT</text></g>
+<path d="M22 145H330" stroke="#2C435B"/><text x="22" y="168" font-size="13" fill="#B3C7DD">Raw inputs. Structured outputs.</text><text x="22" y="192" font-size="11" fill="#7794AD">Built for repeatable, practical tasks.</text></g>
+<text x="54" y="325" font-size="11" letter-spacing="1.6" fill="#7794AD">BS DATA SCIENCE  /  AIR UNIVERSITY</text><text x="1144" y="325" font-size="11" letter-spacing="1.6" text-anchor="end" fill="#7794AD">@ABDULHADYYY</text>
+</g></svg>
