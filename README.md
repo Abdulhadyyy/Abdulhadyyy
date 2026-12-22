@@ -4,43 +4,48 @@
   <img alt="Abdul Hadi — Data Integration and Automation" src="assets/ah-portfolio-light.svg" width="100%">
 </picture>
 
-## Turning messy data into usable outputs.
+## From raw data to reliable workflows.
 
-I'm **Abdul Hadi**, a BS Data Science student at Air University, Pakistan. I build Python-based tools for data extraction, spreadsheet workflows and repeatable business processes. My current focus is data integration and automation, with a longer-term direction in data engineering.
+I'm **Abdul Hadi**, a BS Data Science student at Air University, Pakistan, building Python tools for API data extraction, spreadsheet automation and repeatable data processing. My focus is practical data integration, with a growing foundation in data engineering.
 
-**Open to small freelance projects and technical collaboration.**
+**Available for small, clearly scoped freelance projects and technical collaboration.**
 
-### What I can help with
+### What I can help you with
 
-| Data extraction & integration | Business data automation |
-| :--- | :--- |
-| Public REST API extraction and pagination | CSV/Excel consolidation and column mapping |
-| JSON to structured CSV/Excel conversion | Duplicate detection and missing-value reports |
-| Schema validation and structured exports | Reproducible data cleaning and transformations |
+- **Extract:** Public API data, pagination and JSON-to-CSV/Excel conversion.
+- **Automate:** Spreadsheet consolidation, column mapping and repeatable transformations.
+- **Validate:** Duplicate detection, missing-value checks and structured output reports.
 
-### Selected work
+## Featured projects
 
-| Project | What it demonstrates | Scope |
-| :--- | :--- | :--- |
-| **[DataFlow](https://github.com/Abdulhadyyy/DataFlow)** | GitHub REST API extraction, pagination, validation, deduplication, job logs and CSV/Excel/JSON exports. | Personal demo · Local web app |
-| **[CleanData](https://github.com/Abdulhadyyy/CleanData)** | Multi-file consolidation, column mapping, cleaning previews, explicit approval and audit reports. | Personal demo · Local web app |
-| **[CloudOptima](https://github.com/Abdulhadyyy/CloudOptima)** | Constraint-based cloud resource allocation, search algorithms and benchmarking. | Academic AI prototype |
-| **[AutoClean EDA Toolkit](https://github.com/Abdulhadyyy/AutoClean-EDA-Toolkit)** | Python/Streamlit exploratory data analysis and data-cleaning workflows. | Academic project |
-| **[RescuePulse Karachi](https://github.com/Abdulhadyyy/RescuePulse-Karachi)** | Ambulance-routing and hospital-capacity coordination simulation. | Academic prototype; not an emergency service |
+<p align="center">
+  <a href="https://github.com/Abdulhadyyy/DataFlow"><img src="assets/dataflow-cover.svg" alt="DataFlow — API data extraction, validation and export" width="48%"></a>
+  <a href="https://github.com/Abdulhadyyy/CleanData"><img src="assets/cleandata-cover.svg" alt="CleanData — spreadsheet consolidation and audit reports" width="48%"></a>
+</p>
 
-### Technical toolkit
+**[DataFlow](https://github.com/Abdulhadyyy/DataFlow)** — A modular local web application for GitHub REST API extraction, pagination, schema validation, deduplication and CSV/Excel/JSON exports. Includes automated tests and job logs.
 
-**Core:** Python · REST APIs · HTTPX / Requests · Pandas · FastAPI · Git / GitHub  
-**Project experience:** Streamlit · Pydantic · OpenPyXL · Pytest · C++ · Prolog  
-**Developing next:** SQL · PostgreSQL · ETL pipelines · orchestration
+**[CleanData](https://github.com/Abdulhadyyy/CleanData)** — A local business-data workspace for multi-file consolidation, configurable cleaning, review-before-apply workflows and audit reports. Includes synthetic examples and automated tests.
+
+### Engineering & research projects
+
+- **[CloudOptima](https://github.com/Abdulhadyyy/CloudOptima)** — Constraint-based multi-cloud resource allocation, search algorithms and benchmarking. *Academic AI prototype.*
+- **[AutoClean EDA Toolkit](https://github.com/Abdulhadyyy/AutoClean-EDA-Toolkit)** — Python and Streamlit workflows for exploratory data analysis and preprocessing. *Academic project.*
+- **[RescuePulse Karachi](https://github.com/Abdulhadyyy/RescuePulse-Karachi)** — Ambulance routing and hospital-capacity coordination simulation. *Academic prototype, not an operational emergency service.*
+
+## Technical toolkit
+
+<img src="assets/tech-stack.svg" alt="Python, FastAPI, Pandas, REST APIs, Git, Pytest, Streamlit and OpenPyXL" width="100%">
+
+**Also explored:** HTTPX, Requests, Pydantic, C++, Prolog.  
+**Developing next:** SQL, PostgreSQL, reliable ETL pipelines and orchestration.
 
 ### How I work
 
-`Understand requirements` → `Build` → `Validate` → `Test` → `Document`
+`Understand` → `Implement` → `Validate` → `Test` → `Document`
 
-My portfolio includes AI-assisted development. I focus on clear requirements, reproducible inputs and outputs, testing and accurate documentation. Local demonstrations and academic prototypes are not production deployments or paid client case studies.
+My portfolio includes AI-assisted development. I focus on clear requirements, reproducible results and accurate documentation. The featured applications are personal demonstrations and academic prototypes, not paid client case studies or production deployments.
 
 ---
 
-**Let's work on a clearly scoped data problem.**  
-I am interested in API-to-spreadsheet workflows, file consolidation and Python automation.
+**Have a repetitive data task?** I'm interested in small API-to-spreadsheet, CSV/Excel consolidation and Python automation projects. Professional contact links will appear in my GitHub profile when added.
