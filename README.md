@@ -48,4 +48,6 @@ My portfolio includes AI-assisted development. I focus on clear requirements, re
 
 ---
 
-**Have a repetitive data task?** I'm interested in small API-to-spreadsheet, CSV/Excel consolidation and Python automation projects. Professional contact links will appear in my GitHub profile when added.
+**Have a repetitive data task?** I'm available for small CSV/Excel consolidation, API-to-spreadsheet, and Python automation projects.
+
+📧 [Abdulhadyyy321@gmail.com](mailto:Abdulhadyyy321@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/abdul-hadi-27573a380)
